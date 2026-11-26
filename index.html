@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITE BOUTIQUE</title>
+    <link rel="stylesheet" href="./style.css">
+    <script defer src="index.js"></script>
+</head>
+
+<body>
+
+    <!--header-->
+
+    <header class="tete">
+        <div class="logo">
+            <p><span>maneva</span>Navalona</p>
+        </div>
+        <ul class="menu">
+            <li><a href="#home">acceuil</a></li>
+            <li><a href="#contener">nos articles</a></li>
+            <li><a href="#temoin">temoignages</a></li>
+            <li><a href="#reservation">commandes</a></li>
+        </ul>
+        <button id="btn">X</button>
+        <button id="menu-btn">:</button>
+    </header>
+
+
+    <!--section home-->
+
+    <section id="home">
+        <div class="acceuil">
+            <h2>tendances pour l'été?</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Amet fugiat cumque temporibus similique.
+                Animi et distinctio odit quibusdam possimus sed inventore quos iure dolores,
+                debitis quam. Pariatur itaque a adipisci!</p>
+            <button><a href="#contener">passer la commande</a></button>
+        </div>
+    </section>
+    <!-- presentation -->
+    <section id="contener">
+        <h2 class="title">l'été et la mode</h2>
+        <h4 class="mini_title">voici quelques articles</h4>
+        <div class="clothe">
+            <div class="clothes">
+                <img src="img/mono.jpg">
+                <di class="toto">
+                    <p>MONOMANCHE</p>
+                    <h2>$87.99</h2>
+                    <a href="#">BUY</a>
+                </di>
+            </div>
+            <div class="clothes">
+                <img src="img/bordo.jpg">
+                <di class="toto">
+                    <p>ROBE STYLEE</p>
+                    <h2>$54.99</h2>
+                    <a href="#">BUY</a>
+                </di>
+            </div>
+            <div class="clothes">
+                <img src="img/newcourte.jpg">
+                <di class="toto">
+                    <p>ROBE COURTE</p>
+                    <h2>$64.99</h2>
+                    <a href="#">BUY</a>
+                </di>
+            </div>
+            <div class="clothes">
+                <img src="img/greenshort.jpg">
+                <di class="toto">
+                    <p>ENSEMBLE SHORT</p>
+                    <h2>$74.99</h2>
+                    <a href="#">BUY</a>
+                </di>
+            </div>
+            <div class="clothes">
+                <img src="img/blueshort.jpg">
+                <di class="toto"></di>
+                <p>ENSEMBLE SHORT</p>
+                <h2>$67.99</h2>
+                <a href="#">BUY</a>
+                </di>
+            </div>
+            <div class="clothes">
+                <img src="img/whitenouv.jpg">
+                <di class="toto">
+                    <p>ENSEMBLE SHORT</p>
+                    <h2>$65.99</h2>
+                    <a href="#">BUY</a>
+                </di>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!--temignage-->
+
+    <section id="temoin">
+        <div class="m-title">
+            <h3>ce que disent nos clientes?</h3>
+        </div>
+        <div class="temoins">
+            <div id="temoignages">
+                <div>
+                    <img src="img/tem1.jpg">
+                </div>
+                <h4>MARIA SANTOS</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non excepturi quas impedit, quos deserunt
+                    consequuntur ratione praesentium reprehenderit, libero, rerum numquam commodi soluta? Expedita
+                    accusantium
+                    quis molestias aliquam dicta. Eum.</p>
+
+            </div>
+            <div id="temoignages">
+                <img src="img/tem2.jpg">
+                <h4>BUMMI HUNTERS</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non excepturi quas impedit, quos deserunt
+                    consequuntur ratione praesentium reprehenderit, libero, rerum numquam commodi soluta? Expedita
+                    accusantium
+                    quis molestias aliquam dicta. Eum.</p>
+
+            </div>
+            <div id="temoignages">
+                <img src="img/tem3.jpg">
+                <h4>DAMIA LORENT</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non excepturi quas impedit, quos deserunt
+                    consequuntur ratione praesentium reprehenderit, libero, rerum numquam commodi soluta? Expedita
+                    accusantium
+                    quis molestias aliquam dicta. Eum.</p>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULAIRE -->
+    <section id="reservation">
+        <div class="m-title">
+            <h3>veuillez remplir le formulaire</h3>
+        </div>
+        <div class="reserve">
+            <form method="post" id="myform">
+                <label for="username">Votre Nom</label>
+                <input type="text" id="username">
+                <span class="error"></span>
+                <label for="useremail">Votre E-mail</label>
+                <input type="email" id="useremail">
+                <span class="mailError"></span>
+                <label for="usernumber">Votre Numero de Téléphone</label>
+                <input type="number" id="usernumber">
+                <span class="numberError"></span>
+                <label for="reservation">Date de Réservation</label>
+                <input type="date">
+                <input type="submit" name="btn" value="COMMANDER">
+            </form>
+        </div>
+    </section>
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>
