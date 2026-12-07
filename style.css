@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'poppins', sans-serif;
+    font-family: 'Poppins', sans-serif;
 }
 
 section {
@@ -36,8 +36,6 @@ header {
     z-index: 10;
 }
 
-
-
 .logo {
     font-size: 25px;
     color: blue;
@@ -52,11 +50,12 @@ header {
 
 .menu {
     display: flex;
+    margin-left: 50px;
 }
 
 .menu li {
     list-style: none;
-    margin: 0 15px;
+    margin: 0 18px;
 }
 
 .menu li a {
@@ -88,30 +87,61 @@ header {
     font-weight: 600;
 }
 
-#btn {
-    padding: 5px;
-    background: goldenrod;
-    border: 1px solid goldenrod;
-    font-size: 14px;
-    visibility: hidden;
-}
-
-#btn:hover {
-    background: orangered
-}
-
+/* Style du bouton */
 #menu-btn {
-    padding: 7px 10px;
-    background: goldenrod;
-    border: 1px solid goldenrod;
-    font-size: 16px;
-    color: #000;
-    font-weight: 900;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    color: blue;
+    position: absolute;
+    right: 40px;
+    margin-right: 0;
+    /* Couleur des barres de l'icône */
+    transition: color 0.2s ease, transform 0.2s ease;
     visibility: hidden;
 }
 
+/* Effet au survol */
 #menu-btn:hover {
-    background: orangered;
+    color: #ef4444;
+    /* Change la couleur au survol */
+    transform: scale(1.1);
+}
+
+/* Taille et épaisseur du trait (optionnel, écrase les attributs HTML) */
+#menu-btn svg {
+    width: 28px;
+    height: 28px;
+    stroke-width: 2.5;
+}
+
+#close-menu {
+    background: transparent;
+    position: absolute;
+    right: 0;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    color: blue;
+    margin-right: 10px;
+    /* Couleur des barres de l'icône */
+    transition: color 0.2s ease, transform 0.2s ease;
+    visibility: hidden;
+}
+
+/* Effet au survol */
+#close-menu:hover {
+    color: #ef4444;
+    /* Change la couleur au survol */
+    transform: scale(1.1);
+}
+
+/* Taille et épaisseur du trait (optionnel, écrase les attributs HTML) */
+#close-menu svg {
+    width: 28px;
+    height: 28px;
+    stroke-width: 2.5;
 }
 
 @media(max-width: 700px) {
@@ -126,7 +156,7 @@ header {
         width: 200px;
         height: 100vh;
         position: absolute;
-        top: 0;
+        top: 10px;
         right: 0;
         z-index: 2;
     }
@@ -135,16 +165,16 @@ header {
         padding-top: 10px;
     }
 
-    #btn {
+    #menu-btn {
         visibility: visible;
-        z-index: 2;
         position: absolute;
         top: 0;
         right: 0;
     }
 
-    #menu-btn {
+    #close-menu {
         visibility: visible;
+        z-index: 4;
         position: absolute;
         top: 0;
         right: 0;
@@ -400,6 +430,7 @@ header {
         height: 635px;
         width: 80%;
         margin-top: 10px;
+        margin-left: 30px;
     }
 
     .temoins #temoignages img {

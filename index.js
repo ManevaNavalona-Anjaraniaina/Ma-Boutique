@@ -8,17 +8,17 @@
 //     }
 // })
 
-const btn = document.getElementById('btn');
+const closeMenu = document.getElementById('close-menu');
 const menu = document.querySelector('.menu');
 const menuBtn = document.getElementById('menu-btn');
 
-btn.addEventListener('click', function () {
+closeMenu.addEventListener('click', function () {
     menu.style.visibility = "hidden";
-    btn.style.visibility = "hidden";
+    closeMenu.style.visibility = "hidden";
 })
 menuBtn.addEventListener('click', function () {
     menu.style.visibility = 'visible';
-    btn.style.visibility = 'visible';
+    closeMenu.style.visibility = 'visible';
 })
 
 
@@ -28,7 +28,7 @@ myform.addEventListener('submit', function (e) {
     const userName = document.getElementById('username');
     const nameRegex = /^[a-zA-Z-_\s]+$/;
     const userMail = document.getElementById('useremail');
-    const userNumber = document.getElementById('usernumber');   
+    const userNumber = document.getElementById('usernumber');
     const numberRegex = /^[0-9\s]+$/;
     if (userName.value.trim() == "") {
         const error = document.querySelector('.error')
